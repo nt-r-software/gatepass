@@ -183,4 +183,4 @@ test/       API and end-to-end tests
 
 Each component keeps its own license: `jose`, `openid-client`, `oauth4webapi` (MIT), Playwright
 (Apache-2.0, tests only), Keycloak and Kong Gateway OSS (Apache-2.0, used as official images).
-This repository does not yet declare a license for its own code.
+The code in this repository is under the [MIT License](LICENSE).
