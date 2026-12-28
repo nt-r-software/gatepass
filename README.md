@@ -1,6 +1,6 @@
 # GatePass 0.1
 
-A small private portal for **fictitious** documents and access requests, built to show a complete
+A small portal for **fictitious** documents and access requests, built to show a complete
 local identity flow: Keycloak (OIDC / OAuth 2.0) → backend-for-frontend → Kong Gateway → API.
 
 > Local demo only. It runs over plain HTTP, uses Keycloak development mode and ships throwaway
