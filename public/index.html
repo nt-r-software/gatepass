@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GatePass</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header>
+    <strong class="brand">GatePass</strong>
+    <div id="account" hidden>
+      <span id="who"></span>
+      <form method="post" action="/auth/logout"><button class="secondary">Log out</button></form>
+    </div>
+  </header>
+  <main>
+    <p id="notice" role="status" hidden></p>
+    <section id="anonymous" class="card" hidden>
+      <h1>Documents and access requests</h1>
+      <p>A local demo portal. Everything in it is fictional.</p>
+      <a class="button" href="/auth/login">Log in</a>
+    </section>
+    <div id="portal" hidden>
+      <section class="card">
+        <h2>Documents</h2>
+        <ul id="documents"></ul>
+      </section>
+      <section class="card">
+        <h2 id="requests-title">My requests</h2>
+        <form id="new-request">
+          <label for="title">New request</label>
+          <input id="title" name="title" required minlength="3" maxlength="120" placeholder="What do you need access to?">
+          <button>Submit</button>
+        </form>
+        <ul id="requests"></ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
